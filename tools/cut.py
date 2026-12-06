@@ -23,7 +23,7 @@ for n in sys.argv[1:]:
     im = Image.open(f'gen/{n}.png').convert('RGBA'); was = im.getextrema()[3][0] < 250
     if not was: im = flood(im) if n == 'i5' else unmix(im)
     im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 24 else 0).getbbox())
-    if n.startswith('i'):
+    if n[0] in 'ip':
         s = round(max(im.size) * 1.08); c = Image.new('RGBA', (s, s)); c.alpha_composite(im, ((s - im.width) // 2, (s - im.height) // 2)); im = c.resize((1024, 1024), Image.LANCZOS)
         im.resize((32, 32), Image.LANCZOS).save(f'out/{n}-32.png')
     im.save(f'out/{n}.png'); print(n, 'transparent-from-gen' if was else 'whitened', im.size, 'corner alpha', im.getpixel((0, 0))[3])
