@@ -1,0 +1,20 @@
+s5 生成失敗
+q1 transparent-from-gen (1024, 1024) corner alpha 0
+q2 transparent-from-gen (1024, 1024) corner alpha 0
+q3 transparent-from-gen (1024, 1024) corner alpha 0
+q4 transparent-from-gen (1024, 1024) corner alpha 0
+q5 transparent-from-gen (1024, 1024) corner alpha 0
+s1 transparent-from-gen (1429, 481) corner alpha 0
+s2 transparent-from-gen (1375, 478) corner alpha 0
+s3 transparent-from-gen (1073, 1110) corner alpha 0
+s4 transparent-from-gen (1389, 383) corner alpha 0
+q1 gen=OK out=OK
+q2 gen=OK out=OK
+q3 gen=OK out=OK
+q4 gen=OK out=OK
+q5 gen=NG out=OK
+s1 gen=OK out=OK
+s2 gen=OK out=OK
+s3 gen=OK out=OK
+s4 gen=OK out=OK
+未完のため公開しない
